@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Capim Zero — Aluguel de Bodes para Limpeza de Terrenos</title>
+<meta name="description" content="Alugue um rebanho de bodes treinados para limpar mato alto, terrenos baldios e pastagens. Sem motosserra, sem fumaça, sem agrotóxico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..900&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ SPRITE DE ÍCONES ============ -->
+<svg style="display:none">
+  <symbol id="icon-goat" viewBox="0 0 220 170">
+    <path d="M58 132 L58 90 Q58 60 90 55 L92 40 Q86 30 92 22 Q98 14 104 22 Q108 14 114 22 Q120 30 114 40 L116 55
+             Q150 56 162 80 Q172 68 188 70 Q180 80 180 92 Q190 96 188 106 Q180 102 172 96
+             Q170 112 156 122 L156 150 L142 150 L142 126 Q130 132 112 132 L112 150 L98 150 L98 132
+             Q80 132 70 126 L70 150 L58 150 Z
+             M150 78 Q156 74 162 76 Q156 80 152 84 Z" />
+    <circle cx="146" cy="68" r="3.4" fill="var(--paper)" />
+  </symbol>
+  <symbol id="icon-leaf" viewBox="0 0 24 24">
+    <path d="M3 21c0-9 6-16 18-18-2 12-9 18-18 18z"/>
+  </symbol>
+  <symbol id="icon-check" viewBox="0 0 24 24">
+    <path d="M4 13l5 5L20 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="icon-arrow" viewBox="0 0 24 24">
+    <path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<!-- ============ CABEÇALHO / NAV ============ -->
+<header class="site-header" id="topo">
+  <div class="wrap header-inner">
+    <a class="logo" href="#topo">
+      <svg class="logo-icon" aria-hidden="true"><use href="#icon-goat"/></svg>
+      <span>Capim <strong>Zero</strong></span>
+    </a>
+    <nav class="nav" id="navMenu">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#rebanho">Rebanho</a>
+      <a href="#calculadora">Calculadora</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato" class="nav-cta">Pedir orçamento</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <div class="hero-text" data-reveal>
+        <p class="eyebrow"><svg class="icon-sm"><use href="#icon-leaf"/></svg> Roçada 100% a bode</p>
+        <h1>Seu mato alto<br>tem os dias<br><span>contados.</span></h1>
+        <p class="lede">Alugamos rebanhos de bodes treinados para devorar capim, mato e vegetação invasora — sem motosserra, sem fumaça, sem dor de cabeça com vizinho.</p>
+        <div class="hero-actions">
+          <a href="#calculadora" class="btn btn-primary">Calcular meu terreno <svg class="icon-sm"><use href="#icon-arrow"/></svg></a>
+          <a href="#como-funciona" class="btn btn-ghost">Como funciona</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>+340</strong><span>terrenos limpos</span></li>
+          <li><strong>0</strong><span>litros de gasolina</span></li>
+          <li><strong>100%</strong><span>adubo de brinde</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="grass-field grass-field--hero">
+          <div class="blade"></div><div class="blade"></div><div class="blade"></div>
+          <div class="blade"></div><div class="blade"></div><div class="blade"></div>
+          <div class="blade"></div><div class="blade"></div><div class="blade"></div>
+          <div class="blade"></div><div class="blade"></div><div class="blade"></div>
+          <div class="blade"></div><div class="blade"></div>
+        </div>
+        <img class="goat-hero" src="images/bode-cutout.png" alt="Bode mascote da Capim Zero, recortado, comendo capim">
+      </div>
+    </div>
+    <div class="divider divider--grass" aria-hidden="true"></div>
+  </section>
+
+  <!-- ============ COMO FUNCIONA ============ -->
+  <section class="section" id="como-funciona">
+    <div class="wrap">
+      <h2 data-reveal>Como funciona o aluguel</h2>
+      <p class="section-lede" data-reveal>Três passos entre o seu mato alto e um terreno limpo de verdade.</p>
+      <ol class="steps">
+        <li data-reveal>
+          <span class="step-num">01</span>
+          <h3>Você manda o tamanho do terreno</h3>
+          <p>Área em m², tipo de vegetação e o endereço. Pode usar a nossa calculadora aqui embaixo.</p>
+        </li>
+        <li data-reveal>
+          <span class="step-num">02</span>
+          <h3>Montamos o rebanho e a cerca móvel</h3>
+          <p>Calculamos quantos bodes o serviço exige, instalamos cerca elétrica portátil e água fresca.</p>
+        </li>
+        <li data-reveal>
+          <span class="step-num">03</span>
+          <h3>Os bodes comem, você recebe o terreno limpo</h3>
+          <p>Monitoramos o rebanho todos os dias e retiramos tudo ao final do contrato — terreno limpo e adubado.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ SOBRE ============ -->
+  <section class="section section--alt" id="sobre">
+    <div class="wrap about-grid">
+      <div class="about-art" data-reveal>
+        <div class="paper-card paper-card--quote">
+          <svg class="icon-md"><use href="#icon-goat"/></svg>
+          <p>"Não vendemos bode.<br>Alugamos o apetite dele."</p>
+        </div>
+        <figure class="photo-tag">
+          <img src="images/rebanho-1.jpg" alt="Bode da Capim Zero comendo capim de boca cheia, no pasto">
+          <figcaption>Faísca, no horário de almoço</figcaption>
+        </figure>
+      </div>
+      <div data-reveal>
+        <p class="eyebrow">Sobre a Capim Zero</p>
+        <h2>Roçadeira é ruidosa.<br>Bode é eficiente.</h2>
+        <p>A Capim Zero nasceu da ideia mais simples do mundo: em vez de pagar por roçadeira, gasolina e mão de obra para abrir caminho no mato, por que não alugar quem já nasceu pronto pra esse trabalho?</p>
+        <p>Cada rebanho é treinado para pastagem em área cercada, é acompanhado por um cuidador da nossa equipe e devolve o solo limpo, adubado e sem o uso de nenhum produto químico.</p>
+        <ul class="check-list">
+          <li><svg class="icon-sm"><use href="#icon-check"/></svg> Sem motosserra, sem roçadeira, sem fumaça</li>
+          <li><svg class="icon-sm"><use href="#icon-check"/></svg> Cerca elétrica portátil e cuidador dedicado</li>
+          <li><svg class="icon-sm"><use href="#icon-check"/></svg> Terreno devolvido limpo e adubado</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONHEÇA O REBANHO ============ -->
+  <section class="section" id="rebanho">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Equipe de campo</p>
+      <h2 data-reveal>Conheça o rebanho</h2>
+      <p class="section-lede" data-reveal>Três funcionários que nunca pediram aumento — e fazem questão de aparecer bem na foto.</p>
+      <div class="crew-grid">
+        <article class="crew-card" data-reveal>
+          <img src="images/rebanho-1.jpg" alt="Faísca, bode branco de barba, comendo capim com a boca cheia">
+          <div class="crew-info">
+            <h3>Faísca</h3>
+            <p class="crew-role">Especialista em mato denso</p>
+            <p>Não larga o serviço enquanto não vê o chão. Sempre o primeiro a entrar quando a cerca é montada.</p>
+          </div>
+        </article>
+        <article class="crew-card" data-reveal>
+          <img src="images/rebanho-2.jpg" alt="Coronel, bode preto e branco, retrato de frente">
+          <div class="crew-info">
+            <h3>Coronel</h3>
+            <p class="crew-role">Líder do rebanho</p>
+            <p>Decide a rota de pastagem do dia e garante que ninguém fique de fora da sombra no horário de pico.</p>
+          </div>
+        </article>
+        <article class="crew-card crew-card--mascot" data-reveal>
+          <div class="crew-photo-frame"><img src="images/bode-cutout.png" alt="Pingo, mascote oficial da Capim Zero"></div>
+          <div class="crew-info">
+            <h3>Pingo</h3>
+            <p class="crew-role">Mascote oficial</p>
+            <p>Estampa o crachá dos cuidadores e a lataria do caminhão. Nunca trabalhou um dia na vida — e tudo bem.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section calc-section" id="calculadora">
+    <div class="wrap">
+      <p class="eyebrow eyebrow--light" data-reveal>Ferramenta</p>
+      <h2 class="light" data-reveal>Calculadora de bodes</h2>
+      <p class="section-lede light" data-reveal>Diga o tamanho do terreno e o tipo de mato. A gente te diz quantos bodes — e quantos dias de almoço — o serviço vai exigir.</p>
+
+      <div class="calc-box" data-reveal>
+        <form class="calc-form" id="calcForm">
+          <div class="field">
+            <label for="area">Área do terreno (m²)</label>
+            <input type="number" id="area" name="area" min="10" step="10" placeholder="Ex: 800" required>
+          </div>
+          <div class="field">
+            <label for="mato">Tipo de vegetação</label>
+            <select id="mato" name="mato">
+              <option value="leve">Capim baixo / leve</option>
+              <option value="medio" selected>Mato médio</option>
+              <option value="denso">Mato denso / arbustos</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary">Calcular rebanho</button>
+        </form>
+
+        <div class="calc-result" id="calcResult" aria-live="polite">
+          <div class="grass-bar-wrap">
+            <span class="grass-bar-label" id="grassLabel">Mato ainda intacto</span>
+            <div class="grass-bar" id="grassBar"><div class="grass-bar-fill" id="grassBarFill"></div></div>
+          </div>
+          <div class="calc-numbers">
+            <div><strong id="numGoats">—</strong><span>bodes recomendados</span></div>
+            <div><strong id="numDays">—</strong><span>dias estimados</span></div>
+          </div>
+          <a href="#contato" class="btn btn-ghost btn-ghost--light" id="calcCta">Pedir orçamento com esse rebanho</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVIÇOS ============ -->
+  <section class="section" id="servicos">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Onde atuamos</p>
+      <h2 data-reveal>Serviços</h2>
+      <div class="cards">
+        <article class="card" data-reveal>
+          <span class="card-tag">Urbano</span>
+          <h3>Terrenos baldios</h3>
+          <p>Limpeza de lotes vazios em área urbana, dentro das normas da prefeitura contra mato alto.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-tag">Condomínios</span>
+          <h3>Loteamentos e condomínios</h3>
+          <p>Manutenção periódica de áreas verdes comuns, com cronograma mensal de pastagem rotativa.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-tag">Rural</span>
+          <h3>Fazendas e pastagens</h3>
+          <p>Recuperação de pasto degradado e controle de vegetação invasora em grandes áreas.</p>
+        </article>
+        <article class="card" data-reveal>
+          <span class="card-tag">Prevenção</span>
+          <h3>Faixas de aceiro</h3>
+          <p>Abertura e manutenção de faixas de segurança contra incêndio na época da seca.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALERIA ============ -->
+  <section class="section section--alt" id="galeria">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal>Resultados</p>
+      <h2 data-reveal>Antes &amp; depois</h2>
+      <p class="section-lede" data-reveal>Deslize para ver a transformação — antes do rebanho chegar e depois que ele saiu.</p>
+
+      <!-- CARROSSEL -->
+      <div class="carousel" id="carousel" data-reveal aria-label="Galeria de antes e depois" aria-roledescription="carrossel">
+        <div class="carousel-track" id="carouselTrack">
+
+          <!-- Slide 1 -->
+          <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 de 3">
+            <div class="before-after">
+              <div class="scene scene--photo">
+                <img src="images/antes-mato-alto.jpg" alt="Mato alto e denso antes da limpeza — Sítio Bela Vista">
+                <span class="scene-tag scene-tag--before">Antes</span>
+              </div>
+              <div class="scene scene--photo">
+                <img src="images/depois-pasto-limpo.jpg" alt="Pasto limpo e baixo depois da limpeza — Sítio Bela Vista">
+                <span class="scene-tag scene-tag--after">Depois</span>
+              </div>
+            </div>
+            <p class="ba-caption">Sítio Bela Vista — 800 m² — 9 dias com 6 bodes</p>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 de 3">
+            <div class="before-after">
+              <div class="scene scene--photo">
+                <img src="images/antes-mato-alto.jpg" alt="Terreno baldio com vegetação invasora — Lote Urbano Centro">
+                <span class="scene-tag scene-tag--before">Antes</span>
+              </div>
+              <div class="scene scene--photo">
+                <img src="images/rebanho-1.jpg" alt="Rebanho trabalhando no lote, com capim já rasteiro">
+                <span class="scene-tag scene-tag--after">Durante</span>
+              </div>
+            </div>
+            <p class="ba-caption">Lote Urbano Centro — 400 m² — 5 dias com 4 bodes</p>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 de 3">
+            <div class="before-after">
+              <div class="scene scene--photo">
+                <img src="images/rebanho-2.jpg" alt="Bodes no início do serviço, pasto ainda alto">
+                <span class="scene-tag scene-tag--before">Início</span>
+              </div>
+              <div class="scene scene--photo">
+                <img src="images/depois-pasto-limpo.jpg" alt="Pasto recuperado após pastagem rotativa — Fazenda Serra">
+                <span class="scene-tag scene-tag--after">Depois</span>
+              </div>
+            </div>
+            <p class="ba-caption">Fazenda Serra Verde — 3 200 m² — 13 dias com 10 bodes</p>
+          </div>
+
+        </div><!-- /carousel-track -->
+
+        <!-- Botões de navegação -->
+        <button class="carousel-btn carousel-btn--prev" id="carouselPrev" aria-label="Slide anterior">&#8592;</button>
+        <button class="carousel-btn carousel-btn--next" id="carouselNext" aria-label="Próximo slide">&#8594;</button>
+
+        <!-- Indicadores -->
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slides">
+          <button class="carousel-dot is-active" role="tab" aria-selected="true"  aria-label="Slide 1"></button>
+          <button class="carousel-dot"            role="tab" aria-selected="false" aria-label="Slide 2"></button>
+          <button class="carousel-dot"            role="tab" aria-selected="false" aria-label="Slide 3"></button>
+        </div>
+      </div><!-- /carousel -->
+
+    </div>
+  </section>
+
+  <!-- ============ DEPOIMENTOS ============ -->
+  <section class="section testimonials">
+    <div class="wrap">
+      <div class="testi-grid">
+        <blockquote data-reveal>
+          <p>"Achei que era brincadeira até ver o rebanho chegar de caminhão. Em duas semanas o terreno do lado da fábrica estava impecável."</p>
+          <cite>— Renata Sousa, síndica de condomínio</cite>
+        </blockquote>
+        <blockquote data-reveal>
+          <p>"Trocamos a roçada mensal pelos bodes e o pasto nunca esteve tão parelho. Sem contar a economia de diesel."</p>
+          <cite>— Edmilson Carvalho, produtor rural</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="section section--alt" id="contato">
+    <div class="wrap contact-grid">
+      <div data-reveal>
+        <p class="eyebrow">Fale com a gente</p>
+        <h2>Peça seu orçamento</h2>
+        <p>Conte o tamanho do terreno e o tipo de mato. Respondemos em até 1 dia útil com uma proposta de rebanho e prazo.</p>
+        <ul class="contact-info">
+          <li><strong>Telefone/WhatsApp</strong><span>(79) 99999-0000</span></li>
+          <li><strong>E-mail</strong><span>orcamento@capimzero.com.br</span></li>
+          <li><strong>Atendimento</strong><span>Seg a sáb, 7h às 17h</span></li>
+        </ul>
+      </div>
+
+      <form class="form" id="contactForm" data-reveal novalidate>
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" autocomplete="name" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="field">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="field">
+          <label for="areaContato">Área do terreno (m²)</label>
+          <input type="number" id="areaContato" name="areaContato" min="10" required>
+          <small class="error-msg"></small>
+        </div>
+        <div class="field field--full">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Endereço, tipo de mato, urgência..." required></textarea>
+          <small class="error-msg"></small>
+        </div>
+        <button type="submit" class="btn btn-primary field--full">Enviar pedido</button>
+        <p class="form-success" id="formSuccess" role="status">Pedido enviado! Em breve nossa equipe entra em contato.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ RODAPÉ ============ -->
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="logo logo--footer" href="#topo">
+      <svg class="logo-icon" aria-hidden="true"><use href="#icon-goat"/></svg>
+      <span>Capim <strong>Zero</strong></span>
+    </a>
+    <nav class="footer-nav">
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#rebanho">Rebanho</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <p class="footer-note">© 2026 Capim Zero — Aluguel de Bodes. Projeto acadêmico fictício, feito para fins didáticos.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
